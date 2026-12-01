@@ -32,7 +32,7 @@
 					class="bg-white size-fit p-2 border-1 rounded-lg border-gray-300 dark:border-gray-600 peer-checked:border-transparent peer-checked:ring-4 peer-checked:ring-purple-300"
 				>
 					<img
-						src={`https://raw.githubusercontent.com/KohKaiSern/polishededitornew/refs/heads/33x/src/gfx/trainers/${model.id}.png`}
+						src={`https://raw.githubusercontent.com/KohKaiSern/polishededitornew/refs/heads/main/src/gfx/trainers/${model.id}.png`}
 						alt="Player model"
 					/>
 				</div>
