@@ -1,4 +1,5 @@
 <script lang="ts">
+	import trainers from '$data/trainers.json';
 	import type { Player } from '$parsers/types';
 	import { NumberInput, TextInput } from '$ui';
 	import { Heading, Label, Radio } from 'flowbite-svelte';
@@ -25,17 +26,13 @@
 <div class="flex flex-col gap-2 mt-3">
 	<Label>In-Game Model</Label>
 	<div class="flex gap-5 mt-2">
-		{#each ['Chris', 'Kris', 'Crys'] as model}
-			<Radio
-				custom
-				bind:group={player.gender}
-				value={{ Chris: 'Male', Kris: 'Female', Crys: 'Non-Binary' }[model]}
-			>
+		{#each trainers.polished as model}
+			<Radio custom bind:group={player.gender} value={model.id}>
 				<div
 					class="bg-white size-fit p-2 border-1 rounded-lg border-gray-300 dark:border-gray-600 peer-checked:border-transparent peer-checked:ring-4 peer-checked:ring-purple-300"
 				>
 					<img
-						src={`https://raw.githubusercontent.com/KohKaiSern/polishededitornew/refs/heads/main/src/gfx/trainers/${model.toLowerCase()}.png`}
+						src={`https://raw.githubusercontent.com/KohKaiSern/polishededitornew/refs/heads/33x/src/gfx/trainers/${model.id}.png`}
 						alt="Player model"
 					/>
 				</div>

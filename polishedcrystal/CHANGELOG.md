@@ -57,7 +57,7 @@ Hotfix release.
 - Temporarily unable to trade pokemon holding mail in link trades to avoid mail corruption. Will be fixed in a future release.
 - Thief and Pickpocket can now put items into bag if one is already held.
 - Turn the player away from the bed in the Fast Ship after resting so they don't accidentally talk to the bed immediately after healing.
-- Turn the player away from the train attendant when arriving in Saffron/Goldenrod so the player doesn't re-initiate the arrival dialogue.
+- Turn the player away from the train attendant when arriving in Saffron/Goldenrod so the player doesn't re-initiate the arrival dialog.
 - Talking to an Pokemon in the overworld sets them seen in the pokedex.
 - Updated Piloswine and Skarmory's back sprites.
 - Updated Para's front animation sprite.
@@ -67,7 +67,7 @@ Hotfix release.
 ### Fixes
 
 - Fixed hurricane move animation.
-- Fix corrupted dialogue Prof. Elm dialogue after Egg hatch, but the player forgot to bring it with them.
+- Fix corrupted Prof. Elm dialog after Egg hatch, but the player forgot to bring it with them.
 - Fix corrupted text in People & Places radio due to Psychic Inver
 - Fix 3DS Virtual Console patches (labels must be <32 chars)
 - More accurate sram/wram mismatch error message.
@@ -282,7 +282,7 @@ _Items And Rewards:_
 - Added GBC Sound key item.
 - The Pokedex UI is overhauled, and is extensive in use and function. This includes a New Unown mode UI, and it plays cries in the new Dex entry mode.
 - Sound effect for new Premier Ball.
-- Added Go-Goggles key item. 
+- Added Go-Goggles key item.
 
 _Overworld And NPCs:_
 - Field moves can be used without teaching TMs/HMs, so long as a member of the party can learn the move (as Headbutt and Teleport are not TMs/HMs, this does not apply). This includes Flash which can be used by pressing A in the dark, but excludes Dig which has no shortcut to use. Fly can be used through the Pokegear Map.
@@ -322,7 +322,7 @@ _Overworld And NPCs:_
 - Plays a sound when the Rocket member takes a gate toll.
 - Toned down poison screen effect for accessibility.
 - Vulcandth added to the NPCs in the dev room.
-- Added sand footprints. 
+- Added sand footprints.
 - Imported some text stuff from Prism.
 - Changed the abbreviation of Speed to Spe instead of Spd as it was ambiguous.
 - Remove roam mon anti-oscillation feature. (In Gen II, and ONLY in Gen II, if you return to the map you previously visited, roamers are forbidden from jumping there.)
@@ -458,7 +458,7 @@ Note: Some of these fixes may be intra-version fixes, and may not be all carried
 - Fixed Sheer Force affecting Thief.
 - Fix Tyrogue evolution in EV disable mode.
 - Fixed surfing behind the lighthouse.
-- Many many improvements to the Battle Engine. 
+- Many many improvements to the Battle Engine.
 - Figy Berry fix.
 - Fixed stat change bug.
 - Stat lowering actions fixes.
@@ -497,7 +497,7 @@ Note: Some of these fixes may be intra-version fixes, and may not be all carried
 - Fixed scene transition for the SS Anne.
 - Museum painting crash fix.
 - Fixed Koffing and Mime Jr. evolution glitch so they can evolve into regional forms at any level.
-- Cleaned up some NPC dialogue to account for removed features.
+- Cleaned up some NPC dialog to account for removed features.
 - Updated some move tutor learnsets and TM/HM learnset to match newer gens more.
 - Removed unnecessary text.
 - Tons of audio fixes.
@@ -544,7 +544,7 @@ Note: Some of these fixes may be intra-version fixes, and may not be all carried
 - Correct background palette for 10 character enemy mon names.
 - Fix Route 16 being full of ghosts! (Near Halloween, no less!)
 - Modernize Illuminate.
-- Quick Draw now only works on attacking moves, and fixed the slideout.   
+- Quick Draw now only works on attacking moves, and fixed the slideout.
 - Fixed bugs with initial and in-game options.
 - Use the originally intended roof colors for Cianwood and Mahogany.
 - Update Battle Tower Picnicker to use the same palette as the one on Route 40.

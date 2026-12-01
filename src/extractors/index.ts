@@ -12,6 +12,7 @@ import moves from './moves';
 import natures from './natures';
 import pokemon from './pokemon';
 import tmhms from './tmhms';
+import trainers from './trainers';
 import { writeJSON } from './utils';
 import versions from './versions';
 import wings from './wings';
@@ -31,6 +32,7 @@ for (const [name, obj] of Object.entries({
 	natures,
 	pokemon,
 	tmhms,
+	trainers,
 	versions,
 	wings
 })) {

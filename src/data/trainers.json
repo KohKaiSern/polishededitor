@@ -1,0 +1,46 @@
+{
+  "polished": [
+    {
+      "id": "PLAYER_MALE",
+      "index": 0,
+      "spritePath": "gfx/trainers/PLAYER_MALE.png"
+    },
+    {
+      "id": "PLAYER_FEMALE",
+      "index": 1,
+      "spritePath": "gfx/trainers/PLAYER_FEMALE.png"
+    },
+    {
+      "id": "PLAYER_ENBY",
+      "index": 2,
+      "spritePath": "gfx/trainers/PLAYER_ENBY.png"
+    },
+    {
+      "id": "PLAYER_BETA",
+      "index": 3,
+      "spritePath": "gfx/trainers/PLAYER_BETA.png"
+    }
+  ],
+  "faithful": [
+    {
+      "id": "PLAYER_MALE",
+      "index": 0,
+      "spritePath": "gfx/trainers/PLAYER_MALE.png"
+    },
+    {
+      "id": "PLAYER_FEMALE",
+      "index": 1,
+      "spritePath": "gfx/trainers/PLAYER_FEMALE.png"
+    },
+    {
+      "id": "PLAYER_ENBY",
+      "index": 2,
+      "spritePath": "gfx/trainers/PLAYER_ENBY.png"
+    },
+    {
+      "id": "PLAYER_BETA",
+      "index": 3,
+      "spritePath": "gfx/trainers/PLAYER_BETA.png"
+    }
+  ]
+}
