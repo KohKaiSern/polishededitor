@@ -25,18 +25,18 @@
 		if (!files![0]) return;
 		toastStatus = true;
 		toastMsg = await validateSave(files![0]);
+		if (toastMsg != 'Save Validated!') {
+			return;
+		}
 		try {
 			data = parseSave(new Uint8Array(await files![0].arrayBuffer()), PF);
 		} catch (error) {
 			console.log(error);
 			toastMsg = 'An unexpected bug has occured. Please report this to Rev3lation.';
 		}
-		if (toastMsg === 'Save Validated!') {
-			setTimeout(() => {
-				toastStatus = false;
-			}, 5000);
-		}
-		return;
+		setTimeout(() => {
+			toastStatus = false;
+		}, 5000);
 	}
 
 	async function validateSave(file: File): Promise<string> {
