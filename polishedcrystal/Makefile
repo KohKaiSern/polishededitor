@@ -1,6 +1,6 @@
 NAME := polishedcrystal
 MODIFIERS :=
-VERSION := 3.2.3
+VERSION := 3.3.0
 AUTHOR := RANGI42
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
@@ -8,11 +8,11 @@ EXTENSION := gbc
 
 TITLE := PKPCRYSTAL
 MCODE := PKPC
-ROMVERSION := 0x32
+ROMVERSION := 0x33
 
 FILLER := 0xff
 
-COPYRIGHT = @$(shell date '+%Y') $(AUTHOR) v$(VERSION)
+COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) v$(VERSION)
 
 ifneq ($(wildcard rgbds/.*),)
 RGBDS ?= rgbds/

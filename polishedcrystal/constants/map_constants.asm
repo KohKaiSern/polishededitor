@@ -322,17 +322,16 @@ ENDM
 	map_const OAKS_LAB,                                    5,  6 ;  7
 
 	newgroup                                                     ; 14
-	map_const ROUTE_2_NORTH,                              10, 18 ;  1
-	map_const ROUTE_3,                                    38, 13 ;  2
-	map_const ROUTE_3_CABLE_CAR_GATE,                      7,  6 ;  3
-	map_const PEWTER_CITY,                                20, 19 ;  4
-	map_const PEWTER_NIDORAN_SPEECH_HOUSE,                 4,  4 ;  5
+	map_const ROUTE_3,                                    38, 13 ;  1
+	map_const ROUTE_3_CABLE_CAR_GATE,                      7,  6 ;  2
+	map_const PEWTER_CITY,                                20, 19 ;  3
+	map_const PEWTER_NIDORAN_SPEECH_HOUSE,                 4,  4 ;  4
+	map_const PEWTER_SNOOZE_SPEECH_HOUSE,                  4,  4 ;  5
 	map_const PEWTER_GYM,                                  5,  7 ;  6
 	map_const PEWTER_MART,                                 6,  4 ;  7
 	map_const PEWTER_POKECENTER_1F,                        6,  4 ;  8
-	map_const PEWTER_SNOOZE_SPEECH_HOUSE,                  4,  4 ;  9
-	map_const PEWTER_MUSEUM_OF_SCIENCE_1F,                10,  4 ; 10
-	map_const PEWTER_MUSEUM_OF_SCIENCE_2F,                 7,  4 ; 11
+	map_const PEWTER_MUSEUM_OF_SCIENCE_1F,                10,  4 ;  9
+	map_const PEWTER_MUSEUM_OF_SCIENCE_2F,                 7,  4 ; 10
 
 	newgroup                                                     ; 15
 	map_const OLIVINE_PORT,                               10, 10 ;  1
@@ -671,8 +670,8 @@ ENDM
 	map_const SAFARI_ZONE_HUB_REST_HOUSE,                  4,  4 ;  5
 	map_const SAFARI_ZONE_EAST_REST_HOUSE,                 4,  4 ;  6
 	map_const SAFARI_ZONE_NORTH_REST_HOUSE,                4,  4 ;  7
-	map_const SAFARI_ZONE_WEST_REST_HOUSE_1,               4,  4 ;  8
-	map_const SAFARI_ZONE_WEST_REST_HOUSE_2,               4,  4 ;  9
+	map_const SAFARI_ZONE_WEST_REST_HOUSE,                 4,  4 ;  8
+	map_const SAFARI_ZONE_WEST_SECRET_HOUSE,               4,  4 ;  9
 
 	newgroup                                                     ; 33
 	map_const VALENCIA_ISLAND,                            14, 12 ;  1
@@ -720,5 +719,8 @@ ENDM
 	map_const NATIONAL_PARK_BUG_CONTEST,                  21, 27 ;  2
 	map_const ROUTE_35_NATIONAL_PARK_GATE,                10,  4 ;  3
 	map_const ROUTE_36_NATIONAL_PARK_GATE,                 5,  4 ;  4
+
+	newgroup                                                     ; 42
+	map_const ROUTE_2_NORTH,                              10, 18 ;  1
 
 DEF NUM_MAP_GROUPS EQU const_value ; 37
