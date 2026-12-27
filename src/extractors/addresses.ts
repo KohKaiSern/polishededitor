@@ -36,6 +36,8 @@ const SYMBOLS = [
 	'wBlueCardBalance',
 	'wPlayerID',
 	'wPlayerGender',
+	'wPlayerPalIndex',
+	'wPlayerObjectPalette',
 	'wPlayerName',
 	'wRivalName',
 	'wMoney',
